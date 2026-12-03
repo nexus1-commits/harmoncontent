@@ -1,9 +1,10 @@
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": ["Organization","ProfessionalService"],
   "@id": "https://www.harmoncontent.com/#organization",
   "name": "Harmon Content",
   "url": "https://www.harmoncontent.com/",
   "description": "Local SEO content, service-page writing and ongoing content support for small service businesses.",
-  "email": "ragini@harmoncontent.com"
+  "email": "hello@harmoncontent.com",
+  "areaServed": [{"@type":"City","name":"Mississauga"},{"@type":"AdministrativeArea","name":"Ontario"}]
 }
