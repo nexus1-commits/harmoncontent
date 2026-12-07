@@ -249,3 +249,8 @@ em { color: var(--green); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* Areas we serve footer block and page FAQ block (added 2026-12-07) */
+.site-footer p.footer-heading { margin-top: 0; font-size: .8125rem; font-weight: 700; color: var(--ink); text-transform: uppercase; letter-spacing: .06em; }
+.faq-block h3 { margin-top: 26px; }
+.areas-grid { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 18px; }

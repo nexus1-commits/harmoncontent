@@ -4,7 +4,7 @@
   "@id": "https://www.harmoncontent.com/#organization",
   "name": "Harmon Content",
   "url": "https://www.harmoncontent.com/",
-  "description": "Local SEO content, service-page writing and ongoing content support for small service businesses.",
+  "description": "Local SEO content, service page writing and ongoing content support for small service businesses.",
   "email": "hello@harmoncontent.com",
-  "areaServed": [{"@type":"City","name":"Mississauga"},{"@type":"AdministrativeArea","name":"Ontario"}]
+  "areaServed": [{"@type":"City","name":"Mississauga"},{"@type":"City","name":"Brampton"},{"@type":"City","name":"Oakville"},{"@type":"City","name":"Toronto"},{"@type":"AdministrativeArea","name":"Ontario"}]
 }
